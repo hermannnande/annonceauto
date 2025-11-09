@@ -1,0 +1,3 @@
+NEXT_PUBLIC_API_URL=https://api.annonceauto.ci/api
+NEXT_PUBLIC_SITE_URL=https://annonceauto.ci
+
